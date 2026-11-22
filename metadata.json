@@ -1,0 +1,6 @@
+{
+  "name": "Birdy Bird",
+  "description": "A polished and responsive Flappy Bird style arcade mobile game built in Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
